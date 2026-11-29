@@ -24,6 +24,7 @@ Intelligent climate control system for 4 Daikin heat exchanger units with air qu
 ### Unit Capabilities
 
 - Available modes: Auto, Heat, Cool, Dry, Fan
+- Mode names map to HA `hvac_mode` values: Auto = `heat_cool`, Fan = `fan_only`
 - Independent on/off control per unit
 - **Constraint**: All units that are ON must use the same mode
 - Temperature control available in Auto, Heat, and Cool modes
