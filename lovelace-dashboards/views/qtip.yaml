@@ -71,9 +71,7 @@ cards:
     state_color: true
   - type: custom:mini-graph-card
     entities:
-      - entity: sensor.2025_cadillac_optiq_super_cruise_last_trip_total_distance
       - entity: sensor.2025_cadillac_optiq_super_cruise_last_trip_electric_econ
-        y_axis: secondary
         show_state: true
     name: Last Trip
     hours_to_show: 672
@@ -84,13 +82,8 @@ cards:
       icon: false
   - type: custom:mini-graph-card
     entities:
-      - entity: sensor.2025_cadillac_optiq_super_cruise_ambient_air_temperature
+      - entity: sensor.qtip_ambient_air_temperature
         name: Ambient
-      - entity: >-
-          sensor.2025_cadillac_optiq_super_cruise_hybrid_battery_minimum_temperature
-        name: Battery
-      - entity: sensor.kewr_daynight_temperature
-        name: Outdoor
     name: Temperature
     hours_to_show: 24
     points_per_hour: 1

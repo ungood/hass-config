@@ -166,7 +166,7 @@ sensor:
     accuracy_decimals: 0
     internal: False
     update_interval: 10s
-    unit_of_measurement: minutes
+    unit_of_measurement: min
     filters:
       - lambda: return x / 60.0;
 ## lambda usage
