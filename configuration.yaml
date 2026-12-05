@@ -5,9 +5,6 @@ default_config:
 # Enable Home Assistant Cloud
 cloud:
 
-http:
-  server_port: 80
-
 # Enable auto configuration of bluetooth
 bluetooth:
 
@@ -35,5 +32,4 @@ homeassistant:
 
 # Lovelace dashboards
 lovelace:
-  mode: storage
   dashboards: !include_dir_named dashboards
